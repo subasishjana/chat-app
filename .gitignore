@@ -1,0 +1,22 @@
+# ENV
+.env
+backend/.env
+frontend/.env
+
+# Node
+node_modules/
+
+# Build
+build/
+dist/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
